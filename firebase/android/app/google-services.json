@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "532973032245",
+    "project_id": "fir-a343e",
+    "storage_bucket": "fir-a343e.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:532973032245:android:27d496b7cc9aaea3c1f27c",
+        "android_client_info": {
+          "package_name": "com.example.firebase"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "532973032245-url3a60t0q92rhiiilvjiac8062s5u6t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC48OW8r0p4avvqPwmTQA9kfQol0x33Y1g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "532973032245-url3a60t0q92rhiiilvjiac8062s5u6t.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
